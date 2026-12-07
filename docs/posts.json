@@ -1,6 +1,27 @@
 {
   "own": [
     {
+      "id": "17999023254117679",
+      "link": "https://www.instagram.com/p/DgoyqEQOGkh/",
+      "user": "@sg88hk",
+      "img": "img/17999023254117679.jpg",
+      "video": false
+    },
+    {
+      "id": "17995184961077085",
+      "link": "https://www.instagram.com/p/Dgoyi94sek-/",
+      "user": "@sg88hk",
+      "img": "img/17995184961077085.jpg",
+      "video": false
+    },
+    {
+      "id": "18123314540001498",
+      "link": "https://www.instagram.com/p/DgoycF_suD3/",
+      "user": "@sg88hk",
+      "img": "img/18123314540001498.jpg",
+      "video": false
+    },
+    {
       "id": "18165085231504781",
       "link": "https://www.instagram.com/p/DgbmeyDERTl/",
       "user": "@sg88hk",
@@ -61,27 +82,6 @@
       "link": "https://www.instagram.com/p/DeyHOAWPRHE/",
       "user": "@sg88hk",
       "img": "img/17977756224134427.jpg",
-      "video": false
-    },
-    {
-      "id": "18128500405734796",
-      "link": "https://www.instagram.com/p/Den_DmSxuvB/",
-      "user": "@sg88hk",
-      "img": "img/18128500405734796.jpg",
-      "video": false
-    },
-    {
-      "id": "18068069024770543",
-      "link": "https://www.instagram.com/reel/Debn6ZtPkPV/",
-      "user": "@sg88hk",
-      "img": "img/18068069024770543.jpg",
-      "video": true
-    },
-    {
-      "id": "17936961534126126",
-      "link": "https://www.instagram.com/p/DeWEPtlP5qP/",
-      "user": "@sg88hk",
-      "img": "img/17936961534126126.jpg",
       "video": false
     }
   ],
@@ -171,5 +171,5 @@
       "video": false
     }
   ],
-  "updated": "2026-12-06T20:09:49.040Z"
+  "updated": "2026-12-07T07:18:29.224Z"
 }
